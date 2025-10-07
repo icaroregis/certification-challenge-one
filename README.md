@@ -34,4 +34,4 @@ Notas Obtidas: 10,9,9.5,10, Média Válida: 9.83
 - Node.js
 
 ## Autor
-Desenvolvido para o desafio de certificação.
+Ícaro Almeida. Desenvolvido para o desafio de certificação.
